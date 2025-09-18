@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+joblib
+sqlalchemy
+click
+python-dateutil
+matplotlib
+jupyterlab
+seaborn
+torch
+torchvision
+tensorboard
+
